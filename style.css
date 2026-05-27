@@ -1,0 +1,185 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0f4f8;
+    color: #333;
+}
+
+/* Cabecera Estilo Talma */
+.main-header {
+    background-color: #052c65; /* Azul oscuro corporativo */
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 4px solid #0056b3;
+}
+
+.header-left h1 {
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+.header-left p {
+    font-size: 11px;
+    color: #a2c4ed;
+    margin-top: 2px;
+    font-weight: 600;
+}
+
+.header-right .clock {
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* Dashboard Layout */
+.dashboard-container {
+    display: flex;
+    padding: 25px;
+    gap: 25px;
+    align-items: flex-start;
+}
+
+/* Tarjeta de Formulario Izquierda */
+.sidebar-card {
+    background: white;
+    width: 25%;
+    min-width: 320px;
+    border-radius: 12px;
+    padding: 25px 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    border-top: 4px solid #2563eb; /* Borde superior azul dinámico */
+}
+
+.sidebar-card h2 {
+    font-size: 14px;
+    color: #1e293b;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.divider {
+    border: 0;
+    height: 1px;
+    background: #e2e8f0;
+    margin: 15px 0 20px 0;
+}
+
+/* Campos de Formulario */
+.inline-inputs {
+    display: flex;
+    gap: 12px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    flex: 1;
+}
+
+.form-group label {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    color: #94a3b8;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    font-style: italic;
+}
+
+input[type="text"], select {
+    width: 100%;
+    padding: 12px 14px;
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 13px;
+    color: #334155;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+
+input[type="text"]::placeholder {
+    color: #94a3b8;
+}
+
+input[type="text"]:focus, select:focus {
+    outline: none;
+    border-color: #2563eb;
+    background: #fff;
+}
+
+/* Botón Registrar */
+.btn-submit {
+    width: 100%;
+    background-color: #1d4ed8;
+    color: white;
+    border: none;
+    padding: 14px;
+    font-size: 13px;
+    font-weight: 700;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s;
+    box-shadow: 0 4px 6px rgba(29, 78, 216, 0.2);
+}
+
+.btn-submit:hover {
+    background-color: #1e40af;
+}
+
+/* Tarjeta del Monitor Derecho */
+.main-monitor-card {
+    background: white;
+    flex: 1;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.monitor-header {
+    background-color: #0f172a; /* Fondo oscuro del encabezado del monitor */
+    padding: 15px 20px;
+}
+
+.monitor-header h3 {
+    color: white;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+/* Tabla de datos limpia */
+.table-container {
+    padding: 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #fff;
+    color: #94a3b8;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 15px 20px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+    letter-spacing: 0.5px;
+}
+
+td {
+    padding: 16px 20px;
+    font-size: 13px;
+    color: #334155;
+    border-bottom: 1px solid #f1f5f9;
+}
